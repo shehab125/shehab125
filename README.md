@@ -7,8 +7,7 @@ I'm a passionate AI and Web Developer with expertise in building intelligent app
 - 👯 I’m looking to collaborate on open-source AI projects, especially in the healthcare or e-commerce sectors.
 - 🤔 I’m looking for help with advanced front-end animations in Angular.
 - 💬 Ask me about **Python, Machine Learning, Angular, or anything related to AI!**
-- 📫 How to reach me: [Your LinkedIn Profile URL] or [Your Email]
-- 😄 Pronouns: He/Him
+- 📫 How to reach me: https://www.linkedin.com/in/shehab-hosny-mohamed-836124242/ or shehabhosny889@gmail.com
 
 ---
 
